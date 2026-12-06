@@ -47,4 +47,5 @@ precmd() {
     echo -ne "\e[1 q"
 }
 
+export SSH_AUTH_SOCK=/Users/kashyapsavaliya/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock
 export CLAUDE_CODE_TMUX_TRUECOLOR=1
