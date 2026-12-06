@@ -26,3 +26,6 @@ _darcs
 
 bin
 LICENSE
+macos
+Brewfile
+dotfiles.png
